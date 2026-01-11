@@ -1,0 +1,62 @@
+h1 {
+    animation: color-change 3s infinite;
+  }
+
+@keyframes color-change {
+    0%   { color: rgb(255, 0, 179); }
+    50%  { color: rgb(229, 255, 0); }
+    100% { color: rgb(0, 0, 0); }
+}
+body {
+    margin: 10;
+    font-family: Arial, sans-serif;
+    background-color: #e1f4ae;
+    color: #c86b6b;
+  }
+  h1 {
+    font-size: 2.5em;
+    text-align: center;
+    margin-top: 20px;
+  }
+  
+  nav ul {
+    list-style: none;
+    background-color: #f69999;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+  }
+  nav li {
+    margin: 10px;
+  }
+  nav a {
+    display: block;
+    padding: 15px 20px;
+    color: white;
+    text-decoration: none;
+    transition: background-color 0.3s ease, color 0.3s ease; 
+  }
+  nav a:hover {
+    background-color: white;
+    color: #f69999;          
+  }
+  #test {
+    border: 2px solid red;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  #head_test {
+    background-color: black;
+    color: white;
+    padding: 20px;
+    display: block;
+    width: fit-content;
+    margin: 50px auto; /* центр + отступ сверху */
+    transition: background-color 0.5s ease, color 0.5s ease;
+  }
+  #head_test:hover {
+    background-color: white;
+    color: black;
+  }
